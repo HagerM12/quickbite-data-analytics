@@ -1,0 +1,2 @@
+total_delivered_orders,orders_with_delivery_time,missing_delivery_time,avg_actual_delivery_minutes,min_delivery_minutes,max_delivery_minutes,delivery_time_stddev,on_time_orders,late_orders,unknown_delivery_status,on_time_rate_pct,late_delivery_rate_pct
+13436,13378,58,33.44,12.00,76.00,10.37,7589,5789,58,56.73,43.27

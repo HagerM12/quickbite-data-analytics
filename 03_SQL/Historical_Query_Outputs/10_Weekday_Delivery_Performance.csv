@@ -1,0 +1,8 @@
+day_name,total_delivered_orders,active_days,avg_daily_orders,avg_delivery_minutes,late_orders,late_delivery_rate_pct,avg_delay_minutes
+Monday,1949,26,74.96,33.12,840,43.32,6.42
+Tuesday,1931,26,74.27,33.57,834,43.35,6.70
+Wednesday,1883,25,75.32,33.97,822,43.86,6.76
+Thursday,1905,26,73.27,33.59,813,42.79,6.87
+Friday,1913,26,73.58,33.00,818,42.96,6.71
+Saturday,1920,26,73.85,33.19,814,42.57,6.73
+Sunday,1935,26,74.42,33.67,848,44.05,6.85

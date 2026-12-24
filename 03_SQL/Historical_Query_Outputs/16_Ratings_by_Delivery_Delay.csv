@@ -1,0 +1,5 @@
+delivery_category,total_orders,rated_orders,rating_response_rate_pct,avg_customer_rating,positive_ratings,positive_rating_pct,negative_ratings,negative_rating_pct
+"On Time / Early",7589,4592,60.51,4.47,4378,95.34,3,0.07
+"Minor Delay",2814,1758,62.47,4.18,1518,86.35,4,0.23
+"Moderate Delay",2650,1691,63.81,3.56,906,53.58,97,5.74
+"Severe Delay",325,213,65.54,2.65,23,10.80,84,39.44

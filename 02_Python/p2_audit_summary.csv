@@ -1,0 +1,13 @@
+Audit_Check,Affected_Records,Decision
+Duplicate rows,0,Pass
+Duplicate primary keys,0,Pass
+Missing primary keys,0,Pass
+Timestamp parsing failures,0,Pass
+Ambiguous date formats,0,Pass
+Invalid foreign keys,0,Pass
+Restaurant name spaces,13,Cleaned
+Missing rider IDs,494,Legitimate missing values
+Missing delivery timestamps,41,Retain rows; NULL duration and late flag
+Negative delivery durations,17,Retain rows; NULL duration and late flag
+Delivery duration outliers,53,Retained
+Business logic violations,0,Pass

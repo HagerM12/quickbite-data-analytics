@@ -1,0 +1,2 @@
+total_delivered_orders,rated_orders,unrated_orders,rating_response_rate_pct,avg_customer_rating,min_rating,max_rating,one_star_orders,two_star_orders,three_star_orders,four_star_orders,five_star_orders,satisfied_customers_pct,dissatisfied_customers_pct
+13436,8291,5145,61.71,4.17,1.0,5.0,15,173,1247,3770,3086,82.69,2.27

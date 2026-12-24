@@ -1,0 +1,2 @@
+analyzed_orders,avg_promised_minutes,avg_actual_minutes,avg_delivery_gap_minutes,avg_delay_minutes,max_delivery_delay,on_time_orders,delayed_1_to_5_min,delayed_5_to_15_min,delayed_over_15_min
+13378,34.30,33.44,-0.85,6.72,33.00,7589,2814,2650,325

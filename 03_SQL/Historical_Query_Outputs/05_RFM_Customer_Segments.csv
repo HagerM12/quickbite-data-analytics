@@ -1,0 +1,9 @@
+customer_segment,total_customers,customer_share_pct,total_orders,total_net_revenue,revenue_share_pct,avg_revenue_per_customer,avg_recency_days,avg_frequency,avg_rfm_score
+Champions,503,16.04,4635,2916587.00,35.02,5798.38,9.30,9.21,13.79
+"High-Value At Risk",412,13.14,2483,1628353.00,19.55,3952.31,97.00,6.03,9.87
+"Loyal Customers",291,9.28,2273,1359767.00,16.33,4672.74,36.67,7.81,11.90
+"Potential Loyalists",458,14.61,1339,825255.00,9.91,1801.87,9.71,2.92,9.89
+"Need Attention",381,12.15,838,530556.00,6.37,1392.54,41.73,2.20,7.28
+"Inactive Customers",485,15.47,906,520025.00,6.24,1072.22,138.61,1.87,4.68
+"At Risk",350,11.16,707,394878.00,4.74,1128.22,82.36,2.02,5.87
+"Recent One-Time Customers",255,8.13,255,152891.00,1.84,599.57,9.95,1.00,6.82

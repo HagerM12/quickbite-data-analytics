@@ -1,0 +1,7 @@
+order_month,delivered_orders,rated_orders,rating_response_rate_pct,avg_customer_rating,positive_rating_pct,negative_rating_pct,late_delivery_rate_pct,avg_on_time_rating,avg_late_delivery_rating
+2026-01,971,593,61.07,4.23,84.82,2.02,37.03,4.49,3.85
+2026-02,1627,947,58.21,4.19,83.42,2.22,39.89,4.48,3.77
+2026-03,2361,1483,62.81,4.21,83.61,1.96,40.36,4.51,3.81
+2026-04,2611,1615,61.85,4.18,82.85,1.67,42.17,4.45,3.83
+2026-05,2787,1728,62.00,4.19,84.14,2.26,40.84,4.45,3.83
+2026-06,3079,1925,62.52,4.10,79.53,3.12,52.40,4.47,3.77

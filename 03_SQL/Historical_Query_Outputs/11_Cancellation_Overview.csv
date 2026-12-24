@@ -1,0 +1,2 @@
+total_orders,delivered_orders,cancelled_orders,cancellation_rate_pct,affected_customers,cancelled_gross_order_value,avg_cancelled_order_value,cancelled_net_revenue
+14673,13436,1237,8.43,948,787405.00,636.54,0.00

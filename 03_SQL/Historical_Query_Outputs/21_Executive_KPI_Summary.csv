@@ -1,0 +1,2 @@
+analysis_start_date,analysis_end_date,total_orders,delivered_orders,cancelled_orders,completion_rate_pct,cancellation_rate_pct,total_customers,active_customers,total_restaurants,active_riders,total_net_revenue,avg_net_order_value,total_discounts,cancelled_order_value,avg_delivery_minutes,late_delivery_rate_pct,avg_customer_rating,rating_response_rate_pct
+2026-01-01,2026-06-30,14673,13436,1237,91.57,8.43,3187,3135,180,220,8328312.00,619.85,311988.00,787405.00,33.44,43.27,4.17,61.71
